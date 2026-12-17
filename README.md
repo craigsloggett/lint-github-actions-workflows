@@ -24,8 +24,8 @@ jobs:
         uses: craigsloggett/lint-github-actions-workflows@v1
 ```
 
-### Inputs
+## Inputs
 
-| Input            | Required? | Default  | Description                                          |
-| ---------------- | --------- | -------- | ---------------------------------------------------- |
-| `go-version`     | `false`   | `1.25.5` | The version of Go to use when running `actionslint`. |
+| Input        | Required | Default  | Description                                          |
+| ------------ | -------- | -------- | ---------------------------------------------------- |
+| `go-version` | No       | `1.26.3` | The version of Go to use when running `actionslint`. |
